@@ -1,4 +1,6 @@
 # Snake-Game
+This is a modified version of the game from https://github.com/techwithtim/Snake-Game, with voice control added.
+
 The classic snake game. Made with pygame.
 
 You can check out my video tutorial series on how to create this game: https://www.youtube.com/watch?v=5tvER0MT14s&t=2s
